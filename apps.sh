@@ -37,8 +37,8 @@ fi
 log "Configuring git identity"
 run omarchy setup git --name "$GIT_NAME" --email "$GIT_EMAIL"
 
-log "Installing packages: ${PACMAN_PACKAGES[*]}"
-run omarchy pkg add "${PACMAN_PACKAGES[@]}"
+log "Installing packages: ${PACKAGES[*]}"
+run omarchy pkg add "${PACKAGES[@]}"
 
 if (( DRY_RUN )) || omarchy pkg aur accessible; then
   log "Installing AUR packages: ${AUR_PACKAGES[*]}"

@@ -16,7 +16,7 @@ DOTFILES_DIR="$HOME/dotfiles"
 
 DOTFILES_PACKAGES=(git hyprland omarchy)
 
-PACMAN_PACKAGES=(godot reaper proton-vpn-cli stow)
+PACKAGES=(godot reaper proton-vpn-cli stow)
 AUR_PACKAGES=(audacity4-bin)
 
 
