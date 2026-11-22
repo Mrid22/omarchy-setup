@@ -11,8 +11,7 @@ if [[ ! -d $dir/.git ]]; then
   run git clone "$DOTFILES_REPO" "$dir"
 fi
 
-# A real config file here would collide with the stowed symlink. Back it up
-# instead of deleting it, and leave an existing symlink alone.
+
 git_config="$HOME/.config/git/config"
 if [[ -e $git_config || -L $git_config ]] && [[ ! -L $git_config ]]; then
   backup="$git_config.bak.$(date +%Y%m%d%H%M%S)"
