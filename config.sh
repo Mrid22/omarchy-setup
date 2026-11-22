@@ -1,7 +1,5 @@
 #!/bin/bash
 
-# Personal values and choices: edit this file to rebrand the setup.
-
 GIT_NAME="Mrid22"
 GIT_EMAIL="mridulaga@outlook.com"
 
@@ -15,7 +13,7 @@ DOTFILES_REPO="git@github.com:Mrid22/dotfiles.git"
 DOTFILES_DIR="$HOME/dotfiles"
 
 
-DOTFILES_PACKAGES=(git hyprland)
+DOTFILES_PACKAGES=(git hyprland omarchy)
 
 PACMAN_PACKAGES=(godot reaper proton-vpn-cli)
 AUR_PACKAGES=(audacity4-bin)

@@ -1,7 +1,5 @@
 #!/bin/bash
 
-# `omarchy default agent <name>` execs the agent (or opens a floating terminal
-# to install it), so set the default file directly instead of launching it.
 agent_file="$HOME/.config/omarchy/defaults/agent"
 if [[ -f $agent_file ]] && [[ $(<"$agent_file") == "$DEFAULT_AGENT" ]]; then
   log "Default agent already $DEFAULT_AGENT"
@@ -13,7 +11,6 @@ fi
 if already "$DEFAULT_BROWSER" omarchy default browser; then
   log "Default browser already $DEFAULT_BROWSER"
 else
-  # Install first: setting a missing browser opens a floating installer terminal.
   if ! command -v "$BROWSER_COMMAND" >/dev/null 2>&1; then
     log "Installing browser $DEFAULT_BROWSER"
     run omarchy install browser "$DEFAULT_BROWSER"
