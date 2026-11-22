@@ -5,6 +5,7 @@ GIT_EMAIL="mridulaga@outlook.com"
 
 DEFAULT_AGENT="opencode"
 DEFAULT_BROWSER="zen"
+BROWSER_COMMAND="zen-browser"
 DEFAULT_TERMINAL="kitty"
 DEFAULT_WORKSPACE_LAYOUT="dwindle"
 

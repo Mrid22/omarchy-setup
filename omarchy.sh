@@ -3,6 +3,8 @@
 if already "$DEFAULT_WORKSPACE_LAYOUT" omarchy hyprland workspace layout default; then
   log "Workspace layout already $DEFAULT_WORKSPACE_LAYOUT"
 else
+  already_status=$?
+  (( already_status == 1 )) || exit "$already_status"
   log "Setting workspace layout to $DEFAULT_WORKSPACE_LAYOUT"
   run omarchy hyprland workspace layout default "$DEFAULT_WORKSPACE_LAYOUT"
 fi

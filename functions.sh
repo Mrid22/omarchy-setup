@@ -1,7 +1,7 @@
 log() {
   local file=${BASH_SOURCE[1]:-$0}
   file=${file##*/}
-  printf '[%s] %s\n' "${file%.sh}" "$*"
+  printf '\033[34m%s\033[0m: %s\n' "${file%.sh}" "$*"
 }
 
 run() {
@@ -25,10 +25,14 @@ write_file() {
 }
 
 # already <expected> <getter command...>
+# Returns 0 if the current value matches, 1 if it differs, 2 if the getter failed.
 already() {
   local expected=$1 current
   shift
-  current=$("$@" 2>/dev/null || true)
+  if ! current=$("$@" 2>/dev/null); then
+    printf 'Failed to read current value: %s\n' "$*" >&2
+    return 2
+  fi
   [[ $current == "$expected" ]]
 }
 

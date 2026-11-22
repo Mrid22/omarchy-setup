@@ -11,6 +11,8 @@ fi
 if already "$DEFAULT_BROWSER" omarchy default browser; then
   log "Default browser already $DEFAULT_BROWSER"
 else
+  already_status=$?
+  (( already_status == 1 )) || exit "$already_status"
   if ! command -v "$BROWSER_COMMAND" >/dev/null 2>&1; then
     log "Installing browser $DEFAULT_BROWSER"
     run omarchy install browser "$DEFAULT_BROWSER"
@@ -22,6 +24,8 @@ fi
 if already "$DEFAULT_TERMINAL" omarchy default terminal; then
   log "Default terminal already $DEFAULT_TERMINAL"
 else
+  already_status=$?
+  (( already_status == 1 )) || exit "$already_status"
   if ! command -v "$DEFAULT_TERMINAL" >/dev/null 2>&1; then
     log "Installing terminal $DEFAULT_TERMINAL"
     run omarchy install terminal "$DEFAULT_TERMINAL"
