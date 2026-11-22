@@ -12,18 +12,12 @@ fi
 
 log "Installling shell plugins"
 
-if (( ${#PLUGIN_IDS[@]} != ${#PLUGIN_REPOS[@]} )); then
-  printf 'PLUGIN_IDS and PLUGIN_REPOS must have the same number of entries\n' >&2
-  exit 1
-fi
-
-if (( ${#PLUGIN_IDS[@]} > 0 )); then
+if (( ${#PLUGIN_REPOS[@]} > 0 )); then
 
   plugins=$(omarchy plugin list --json)
 
-  for i in "${!PLUGIN_IDS[@]}"; do
-    id=${PLUGIN_IDS[$i]}
-    repo=${PLUGIN_REPOS[$i]}
+  for id in "${!PLUGIN_REPOS[@]}"; do
+    repo=${PLUGIN_REPOS[$id]}
 
     if jq -e --arg id "$id" 'any(.[]; .id == $id)' <<<"$plugins" >/dev/null; then
       if jq -e --arg id "$id" 'any(.[]; .id == $id and .enabled)' <<<"$plugins" >/dev/null; then

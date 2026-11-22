@@ -20,6 +20,7 @@ PACKAGES=(godot reaper proton-vpn-cli stow)
 AUR_PACKAGES=(audacity4-bin)
 
 
-# Shell plugins: PLUGIN_REPOS[i] must be the repo for PLUGIN_IDS[i].
-PLUGIN_IDS=(tharin.protonvpn)
-PLUGIN_REPOS=(https://github.com/tharinfernando/omarchy-protonvpn.git)
+# Shell plugins: plugin ID -> repository URL.
+declare -A PLUGIN_REPOS=(
+  [tharin.protonvpn]=https://github.com/tharinfernando/omarchy-protonvpn.git
+)
