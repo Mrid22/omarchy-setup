@@ -18,6 +18,7 @@ DOTFILES_PACKAGES=(git hyprland omarchy)
 
 PACKAGES=(godot reaper proton-vpn-cli stow)
 AUR_PACKAGES=(audacity4-bin)
+DROP_PACKAGES=(chromium)
 
 
 # Shell plugins: git URLs. The plugin ID is read from each repo's manifest.json.
