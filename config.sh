@@ -14,9 +14,9 @@ DOTFILES_REPO="git@github.com:Mrid22/dotfiles.git"
 DOTFILES_DIR="$HOME/dotfiles"
 
 
-DOTFILES_PACKAGES=(git hyprland omarchy)
+DOTFILES_PACKAGES=(git hyprland omarchy kitty)
 
-PACKAGES=(godot reaper proton-vpn-cli stow)
+PACKAGES=(godot reaper proton-vpn-cli stow github-cli git-delta omarchy-zsh)
 AUR_PACKAGES=(audacity4-bin)
 DROP_PACKAGES=(chromium)
 

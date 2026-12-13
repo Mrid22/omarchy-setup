@@ -30,6 +30,8 @@ done
 . "$SCRIPT_DIR/apps.sh"
 . "$SCRIPT_DIR/keyd.sh"
 . "$SCRIPT_DIR/dotfiles.sh"
+. "$SCRIPT_DIR/mise.sh"
+. "$SCRIPT_DIR/shell.sh"
 . "$SCRIPT_DIR/debloat.sh"
 
 log "Setup complete"
